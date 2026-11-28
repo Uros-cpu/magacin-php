@@ -12,6 +12,28 @@ The UI is in Serbian.
 - **Users and roles** – `admin` manages items and users; `magacioner` (warehouse clerk) records receipts and issues.
 - **REST API** – JSON endpoints protected with HTTP Basic auth.
 
+## Screenshots
+
+**Dashboard** – totals, reorder list and latest stock movements
+
+![Dashboard](screenshots/dashboard.png)
+
+**Items** – items at or below minimum stock are highlighted
+
+![Items](screenshots/items.png)
+
+**Stock issue**
+
+![Stock issue](screenshots/stock-issue.png)
+
+**Movement history**
+
+![Movement history](screenshots/history.png)
+
+**Users and roles**
+
+![Users](screenshots/users.png)
+
 ## Security
 
 - PDO with real prepared statements (no SQL injection).
