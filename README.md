@@ -58,6 +58,11 @@ partials/             shared layout
 api/                  REST API (Flight)
 database/schema.sql   database schema + sample items
 ```
+## Automated tests
+
+[![Tests](https://github.com/Uros-cpu/magacin-tests/actions/workflows/tests.yml/badge.svg)](https://github.com/Uros-cpu/magacin-tests/actions/workflows/tests.yml)
+
+UI tests (Selenium) and REST API tests (REST Assured) for this app are in a separate repository: **[magacin-tests](https://github.com/Uros-cpu/magacin-tests)** – 58 tests that run on every push with GitHub Actions.
 
 ## Running locally (XAMPP)
 
